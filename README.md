@@ -1,6 +1,35 @@
-# Gabriel Ysidro
+<div align="center">
+  <img src="assets/banner.svg" alt="Gabriel Ysidro — Machine Learning & Data Engineer" width="100%">
+</div>
 
 I'm Gabriel, a Machine Learning Engineer and Data Engineer from Lima, Peru (UTC-5). Most days I'm writing PySpark pipelines, training a vision model, or poking at my self-hosted Kubernetes cluster. Longer version and CV at [gabrielysidro.me](https://gabrielysidro.me).
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-1F2A22?style=flat-square&logo=python&logoColor=BEF264" alt="Python">
+  <img src="https://img.shields.io/badge/PyTorch-1F2A22?style=flat-square&logo=pytorch&logoColor=BEF264" alt="PyTorch">
+  <img src="https://img.shields.io/badge/AWS-1F2A22?style=flat-square&logo=amazonwebservices&logoColor=BEF264" alt="AWS">
+  <img src="https://img.shields.io/badge/Apache%20Spark-1F2A22?style=flat-square&logo=apachespark&logoColor=BEF264" alt="Apache Spark">
+  <img src="https://img.shields.io/badge/Kubernetes-1F2A22?style=flat-square&logo=kubernetes&logoColor=BEF264" alt="Kubernetes">
+  <img src="https://img.shields.io/badge/Terraform-1F2A22?style=flat-square&logo=terraform&logoColor=BEF264" alt="Terraform">
+  <img src="https://img.shields.io/badge/PostgreSQL-1F2A22?style=flat-square&logo=postgresql&logoColor=BEF264" alt="PostgreSQL">
+  <img src="https://img.shields.io/badge/Oracle%20AI%20DB-1F2A22?style=flat-square&logo=oracle&logoColor=BEF264" alt="Oracle AI DB">
+</p>
+
+<div align="center">
+  <img src="assets/stats.svg" alt="GitHub telemetry for the last 12 months: contributions, commits, pull requests, reviews, issues, public repos, top languages and consistency" width="100%">
+</div>
+
+<div align="center">
+  <img src="assets/activity.svg" alt="Contribution calendar and weekly pace over the last 12 months" width="100%">
+</div>
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gabrielWYP/gabrielWYP/output/github-contribution-grid-snake-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/gabrielWYP/gabrielWYP/output/github-contribution-grid-snake.svg">
+    <img alt="Contribution graph snake animation" src="https://raw.githubusercontent.com/gabrielWYP/gabrielWYP/output/github-contribution-grid-snake.svg" width="100%">
+  </picture>
+</div>
 
 ## What I'm doing now
 

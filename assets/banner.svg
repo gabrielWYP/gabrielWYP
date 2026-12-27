@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="240" viewBox="0 0 1200 240" role="img" aria-label="Gabriel Ysidro — Machine Learning and Data Engineer, Lima, Perú">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#090B0A"/>
+      <stop offset="1" stop-color="#101712"/>
+    </linearGradient>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#162019" stroke-width="1"/>
+    </pattern>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#BEF264" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#BEF264" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect x="0.75" y="0.75" width="1198.5" height="238.5" rx="18" fill="url(#bg)" stroke="#1F2A22" stroke-width="1.5"/>
+  <rect x="2" y="2" width="1196" height="236" rx="17" fill="url(#grid)" opacity="0.6"/>
+
+  <circle cx="1010" cy="120" r="150" fill="url(#glow)"/>
+  <g fill="none" stroke="#243128" stroke-width="1.2">
+    <circle cx="1010" cy="120" r="92"/>
+    <circle cx="1010" cy="120" r="62" stroke-dasharray="3 6"/>
+    <circle cx="1010" cy="120" r="34"/>
+    <path d="M 894 120 H 1126"/>
+    <path d="M 1010 4 V 236"/>
+  </g>
+  <g stroke="#3E5A33" stroke-width="1.4">
+    <path d="M 1010 120 L 1086 74"/>
+    <path d="M 1010 120 L 928 88"/>
+    <path d="M 1010 120 L 1062 168"/>
+  </g>
+  <g>
+    <circle cx="1086" cy="74" r="4.5" fill="#BEF264"/>
+    <circle cx="928" cy="88" r="3.5" fill="#F4F6F5"/>
+    <circle cx="1062" cy="168" r="3.5" fill="#F4F6F5"/>
+    <circle cx="1010" cy="120" r="7" fill="#BEF264"/>
+    <circle cx="1010" cy="120" r="14" fill="none" stroke="#BEF264" stroke-opacity="0.35" stroke-width="1.2"/>
+  </g>
+  <path d="M 922 120 l 10 0 l 5 -14 l 7 28 l 6 -20 l 5 6 l 31 0" fill="none" stroke="#BEF264" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" opacity="0.75"/>
+
+  <rect x="56" y="46" width="22" height="3" rx="1.5" fill="#BEF264"/>
+  <text x="90" y="52" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" letter-spacing="3" fill="#BEF264">MACHINE LEARNING / DATA ENGINEER</text>
+
+  <text x="56" y="134" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="76" font-weight="800" letter-spacing="-1.5" fill="#F4F6F5">Gabriel Ysidro<tspan fill="#BEF264">.</tspan></text>
+
+  <text x="58" y="176" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="18" fill="#B8C2BB">Production ML systems, data pipelines and a self-hosted K3S cloud.</text>
+
+  <text x="58" y="210" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" letter-spacing="1" fill="#8A938C">LIMA, PERÚ · UTC-5 · gabrielysidro.me</text>
+</svg>

@@ -8,7 +8,7 @@
 <rect x="0.75" y="0.75" width="898.5" height="358.5" rx="16" fill="#0B0E0C" stroke="#1F2A22" stroke-width="1.5"/>
 <rect x="28" y="24" width="4" height="18" rx="2" fill="#BEF264"/>
 <text x="42" y="39" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13" font-weight="700" letter-spacing="2.5" fill="#F4F6F5">CONTRIBUTION FLOW</text>
-<text x="868" y="39" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" fill="#8A938C">LAST 12 MONTHS · 1,340 CONTRIBUTIONS</text>
+<text x="868" y="39" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" fill="#8A938C">LAST 12 MONTHS · 1,341 CONTRIBUTIONS</text>
 <line x1="32" y1="56" x2="868" y2="56" stroke="#1F2A22" stroke-width="1"/>
 <text x="79" y="70" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" fill="#8A938C">JAN</text>
 <text x="139" y="70" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" fill="#8A938C">FEB</text>
@@ -44,8 +44,8 @@
 <rect x="94" y="108" width="12" height="12" rx="2" fill="#121814"><title>2026-01-13: 0 contributions</title></rect>
 <rect x="94" y="123" width="12" height="12" rx="2" fill="#121814"><title>2026-01-14: 0 contributions</title></rect>
 <rect x="94" y="138" width="12" height="12" rx="2" fill="#121814"><title>2026-01-15: 0 contributions</title></rect>
-<rect x="94" y="153" width="12" height="12" rx="2" fill="#BEF264"><title>2026-01-16: 17 contributions</title></rect>
-<rect x="94" y="168" width="12" height="12" rx="2" fill="#BEF264"><title>2026-01-17: 27 contributions</title></rect>
+<rect x="94" y="153" width="12" height="12" rx="2" fill="#BEF264"><title>2026-01-16: 16 contributions</title></rect>
+<rect x="94" y="168" width="12" height="12" rx="2" fill="#BEF264"><title>2026-01-17: 28 contributions</title></rect>
 <rect x="109" y="78" width="12" height="12" rx="2" fill="#8CD33E"><title>2026-01-18: 12 contributions</title></rect>
 <rect x="109" y="93" width="12" height="12" rx="2" fill="#2C4A20"><title>2026-01-19: 3 contributions</title></rect>
 <rect x="109" y="108" width="12" height="12" rx="2" fill="#121814"><title>2026-01-20: 0 contributions</title></rect>
@@ -53,8 +53,8 @@
 <rect x="109" y="138" width="12" height="12" rx="2" fill="#121814"><title>2026-01-22: 0 contributions</title></rect>
 <rect x="109" y="153" width="12" height="12" rx="2" fill="#8CD33E"><title>2026-01-23: 10 contributions</title></rect>
 <rect x="109" y="168" width="12" height="12" rx="2" fill="#BEF264"><title>2026-01-24: 20 contributions</title></rect>
-<rect x="124" y="78" width="12" height="12" rx="2" fill="#8CD33E"><title>2026-01-25: 9 contributions</title></rect>
-<rect x="124" y="93" width="12" height="12" rx="2" fill="#2C4A20"><title>2026-01-26: 2 contributions</title></rect>
+<rect x="124" y="78" width="12" height="12" rx="2" fill="#8CD33E"><title>2026-01-25: 8 contributions</title></rect>
+<rect x="124" y="93" width="12" height="12" rx="2" fill="#2C4A20"><title>2026-01-26: 3 contributions</title></rect>
 <rect x="124" y="108" width="12" height="12" rx="2" fill="#121814"><title>2026-01-27: 0 contributions</title></rect>
 <rect x="124" y="123" width="12" height="12" rx="2" fill="#121814"><title>2026-01-28: 0 contributions</title></rect>
 <rect x="124" y="138" width="12" height="12" rx="2" fill="#121814"><title>2026-01-29: 0 contributions</title></rect>
@@ -85,8 +85,8 @@
 <rect x="184" y="93" width="12" height="12" rx="2" fill="#121814"><title>2026-02-23: 0 contributions</title></rect>
 <rect x="184" y="108" width="12" height="12" rx="2" fill="#121814"><title>2026-02-24: 0 contributions</title></rect>
 <rect x="184" y="123" width="12" height="12" rx="2" fill="#121814"><title>2026-02-25: 0 contributions</title></rect>
-<rect x="184" y="138" width="12" height="12" rx="2" fill="#BEF264"><title>2026-02-26: 31 contributions</title></rect>
-<rect x="184" y="153" width="12" height="12" rx="2" fill="#8CD33E"><title>2026-02-27: 11 contributions</title></rect>
+<rect x="184" y="138" width="12" height="12" rx="2" fill="#BEF264"><title>2026-02-26: 30 contributions</title></rect>
+<rect x="184" y="153" width="12" height="12" rx="2" fill="#8CD33E"><title>2026-02-27: 12 contributions</title></rect>
 <rect x="184" y="168" width="12" height="12" rx="2" fill="#BEF264"><title>2026-02-28: 32 contributions</title></rect>
 <rect x="199" y="78" width="12" height="12" rx="2" fill="#8CD33E"><title>2026-03-01: 8 contributions</title></rect>
 <rect x="199" y="93" width="12" height="12" rx="2" fill="#121814"><title>2026-03-02: 0 contributions</title></rect>
@@ -108,8 +108,8 @@
 <rect x="229" y="123" width="12" height="12" rx="2" fill="#121814"><title>2026-03-18: 0 contributions</title></rect>
 <rect x="229" y="138" width="12" height="12" rx="2" fill="#121814"><title>2026-03-19: 0 contributions</title></rect>
 <rect x="229" y="153" width="12" height="12" rx="2" fill="#121814"><title>2026-03-20: 0 contributions</title></rect>
-<rect x="229" y="168" width="12" height="12" rx="2" fill="#2C4A20"><title>2026-03-21: 1 contributions</title></rect>
-<rect x="244" y="78" width="12" height="12" rx="2" fill="#121814"><title>2026-03-22: 0 contributions</title></rect>
+<rect x="229" y="168" width="12" height="12" rx="2" fill="#121814"><title>2026-03-21: 0 contributions</title></rect>
+<rect x="244" y="78" width="12" height="12" rx="2" fill="#2C4A20"><title>2026-03-22: 1 contributions</title></rect>
 <rect x="244" y="93" width="12" height="12" rx="2" fill="#121814"><title>2026-03-23: 0 contributions</title></rect>
 <rect x="244" y="108" width="12" height="12" rx="2" fill="#121814"><title>2026-03-24: 0 contributions</title></rect>
 <rect x="244" y="123" width="12" height="12" rx="2" fill="#121814"><title>2026-03-25: 0 contributions</title></rect>
@@ -209,8 +209,8 @@
 <rect x="439" y="168" width="12" height="12" rx="2" fill="#121814"><title>2026-06-27: 0 contributions</title></rect>
 <rect x="454" y="78" width="12" height="12" rx="2" fill="#568F2F"><title>2026-06-28: 4 contributions</title></rect>
 <rect x="454" y="93" width="12" height="12" rx="2" fill="#121814"><title>2026-06-29: 0 contributions</title></rect>
-<rect x="454" y="108" width="12" height="12" rx="2" fill="#568F2F"><title>2026-06-30: 5 contributions</title></rect>
-<rect x="454" y="123" width="12" height="12" rx="2" fill="#121814"><title>2026-07-01: 0 contributions</title></rect>
+<rect x="454" y="108" width="12" height="12" rx="2" fill="#568F2F"><title>2026-06-30: 4 contributions</title></rect>
+<rect x="454" y="123" width="12" height="12" rx="2" fill="#2C4A20"><title>2026-07-01: 1 contributions</title></rect>
 <rect x="454" y="138" width="12" height="12" rx="2" fill="#8CD33E"><title>2026-07-02: 12 contributions</title></rect>
 <rect x="454" y="153" width="12" height="12" rx="2" fill="#568F2F"><title>2026-07-03: 4 contributions</title></rect>
 <rect x="454" y="168" width="12" height="12" rx="2" fill="#8CD33E"><title>2026-07-04: 10 contributions</title></rect>
@@ -251,13 +251,13 @@
 <rect x="529" y="168" width="12" height="12" rx="2" fill="#121814"><title>2026-08-08: 0 contributions</title></rect>
 <rect x="544" y="78" width="12" height="12" rx="2" fill="#121814"><title>2026-08-09: 0 contributions</title></rect>
 <rect x="544" y="93" width="12" height="12" rx="2" fill="#121814"><title>2026-08-10: 0 contributions</title></rect>
-<rect x="544" y="108" width="12" height="12" rx="2" fill="#568F2F"><title>2026-08-11: 5 contributions</title></rect>
-<rect x="544" y="123" width="12" height="12" rx="2" fill="#BEF264"><title>2026-08-12: 20 contributions</title></rect>
+<rect x="544" y="108" width="12" height="12" rx="2" fill="#568F2F"><title>2026-08-11: 4 contributions</title></rect>
+<rect x="544" y="123" width="12" height="12" rx="2" fill="#BEF264"><title>2026-08-12: 21 contributions</title></rect>
 <rect x="544" y="138" width="12" height="12" rx="2" fill="#121814"><title>2026-08-13: 0 contributions</title></rect>
 <rect x="544" y="153" width="12" height="12" rx="2" fill="#121814"><title>2026-08-14: 0 contributions</title></rect>
-<rect x="544" y="168" width="12" height="12" rx="2" fill="#8CD33E"><title>2026-08-15: 10 contributions</title></rect>
-<rect x="559" y="78" width="12" height="12" rx="2" fill="#BEF264"><title>2026-08-16: 54 contributions</title></rect>
-<rect x="559" y="93" width="12" height="12" rx="2" fill="#121814"><title>2026-08-17: 0 contributions</title></rect>
+<rect x="544" y="168" width="12" height="12" rx="2" fill="#8CD33E"><title>2026-08-15: 8 contributions</title></rect>
+<rect x="559" y="78" width="12" height="12" rx="2" fill="#BEF264"><title>2026-08-16: 55 contributions</title></rect>
+<rect x="559" y="93" width="12" height="12" rx="2" fill="#2C4A20"><title>2026-08-17: 1 contributions</title></rect>
 <rect x="559" y="108" width="12" height="12" rx="2" fill="#121814"><title>2026-08-18: 0 contributions</title></rect>
 <rect x="559" y="123" width="12" height="12" rx="2" fill="#121814"><title>2026-08-19: 0 contributions</title></rect>
 <rect x="559" y="138" width="12" height="12" rx="2" fill="#121814"><title>2026-08-20: 0 contributions</title></rect>
@@ -374,8 +374,8 @@
 <rect x="799" y="123" width="12" height="12" rx="2" fill="#121814"><title>2026-12-09: 0 contributions</title></rect>
 <rect x="799" y="138" width="12" height="12" rx="2" fill="#121814"><title>2026-12-10: 0 contributions</title></rect>
 <rect x="799" y="153" width="12" height="12" rx="2" fill="#121814"><title>2026-12-11: 0 contributions</title></rect>
-<rect x="799" y="168" width="12" height="12" rx="2" fill="#8CD33E"><title>2026-12-12: 7 contributions</title></rect>
-<rect x="814" y="78" width="12" height="12" rx="2" fill="#121814"><title>2026-12-13: 0 contributions</title></rect>
+<rect x="799" y="168" width="12" height="12" rx="2" fill="#568F2F"><title>2026-12-12: 6 contributions</title></rect>
+<rect x="814" y="78" width="12" height="12" rx="2" fill="#2C4A20"><title>2026-12-13: 1 contributions</title></rect>
 <rect x="814" y="93" width="12" height="12" rx="2" fill="#2C4A20"><title>2026-12-14: 2 contributions</title></rect>
 <rect x="814" y="108" width="12" height="12" rx="2" fill="#121814"><title>2026-12-15: 0 contributions</title></rect>
 <rect x="814" y="123" width="12" height="12" rx="2" fill="#121814"><title>2026-12-16: 0 contributions</title></rect>
@@ -388,16 +388,16 @@
 <rect x="829" y="123" width="12" height="12" rx="2" fill="#121814"><title>2026-12-23: 0 contributions</title></rect>
 <rect x="829" y="138" width="12" height="12" rx="2" fill="#2C4A20"><title>2026-12-24: 1 contributions</title></rect>
 <rect x="829" y="153" width="12" height="12" rx="2" fill="#2C4A20"><title>2026-12-25: 3 contributions</title></rect>
-<rect x="829" y="168" width="12" height="12" rx="2" fill="#BEF264"><title>2026-12-26: 28 contributions</title></rect>
-<rect x="844" y="78" width="12" height="12" rx="2" fill="#2C4A20"><title>2026-12-27: 2 contributions</title></rect>
+<rect x="829" y="168" width="12" height="12" rx="2" fill="#BEF264"><title>2026-12-26: 27 contributions</title></rect>
+<rect x="844" y="78" width="12" height="12" rx="2" fill="#568F2F"><title>2026-12-27: 4 contributions</title></rect>
 <text x="64" y="214" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" letter-spacing="1.4" fill="#8A938C">WEEKLY PACE</text>
 <text x="868" y="214" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" fill="#55625A">peak 127 / week</text>
 <line x1="64" y1="302" x2="868" y2="302" stroke="#1B241E" stroke-width="1"/>
 <line x1="64" y1="224" x2="868" y2="224" stroke="#1B241E" stroke-width="1" stroke-dasharray="3 5"/>
-<path d="M 70.0,302 L 70.0,302.0 L 85.0,301.5 L 100.0,279.1 L 115.0,278.6 L 130.0,288.5 L 145.0,276.5 L 160.0,294.7 L 175.0,285.4 L 190.0,262.5 L 205.0,277.1 L 220.0,301.5 L 235.0,298.4 L 250.0,302.0 L 265.0,300.4 L 280.0,297.8 L 295.0,302.0 L 310.0,294.2 L 325.0,293.7 L 340.0,296.3 L 355.0,294.7 L 370.0,293.7 L 385.0,293.7 L 400.0,286.4 L 415.0,281.7 L 430.0,302.0 L 445.0,302.0 L 460.0,283.8 L 475.0,291.6 L 490.0,297.8 L 505.0,302.0 L 520.0,298.9 L 535.0,302.0 L 550.0,283.8 L 565.0,273.9 L 580.0,236.0 L 595.0,298.4 L 610.0,297.8 L 625.0,291.1 L 640.0,294.2 L 655.0,291.1 L 670.0,302.0 L 685.0,282.8 L 700.0,276.5 L 715.0,269.8 L 730.0,237.0 L 745.0,265.6 L 760.0,266.1 L 775.0,296.3 L 790.0,302.0 L 805.0,295.8 L 820.0,301.0 L 835.0,285.4 L 850.0,301.0 L 850.0,302 Z" fill="url(#flowFill)"/>
-<polyline points="70.0,302.0 85.0,301.5 100.0,279.1 115.0,278.6 130.0,288.5 145.0,276.5 160.0,294.7 175.0,285.4 190.0,262.5 205.0,277.1 220.0,301.5 235.0,298.4 250.0,302.0 265.0,300.4 280.0,297.8 295.0,302.0 310.0,294.2 325.0,293.7 340.0,296.3 355.0,294.7 370.0,293.7 385.0,293.7 400.0,286.4 415.0,281.7 430.0,302.0 445.0,302.0 460.0,283.8 475.0,291.6 490.0,297.8 505.0,302.0 520.0,298.9 535.0,302.0 550.0,283.8 565.0,273.9 580.0,236.0 595.0,298.4 610.0,297.8 625.0,291.1 640.0,294.2 655.0,291.1 670.0,302.0 685.0,282.8 700.0,276.5 715.0,269.8 730.0,237.0 745.0,265.6 760.0,266.1 775.0,296.3 790.0,302.0 805.0,295.8 820.0,301.0 835.0,285.4 850.0,301.0" fill="none" stroke="#BEF264" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
-<circle cx="850.0" cy="301.0" r="3.5" fill="#BEF264" stroke="#0B0E0C" stroke-width="1.5"/>
-<text x="32" y="336" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" fill="#8A938C">132 active days · best day 73 on 23 Aug 2026</text>
+<path d="M 70.0,302 L 70.0,302.0 L 85.0,301.5 L 100.0,279.1 L 115.0,278.6 L 130.0,288.5 L 145.0,276.5 L 160.0,294.7 L 175.0,285.4 L 190.0,262.5 L 205.0,277.1 L 220.0,301.5 L 235.0,298.9 L 250.0,301.5 L 265.0,300.4 L 280.0,297.8 L 295.0,302.0 L 310.0,294.2 L 325.0,293.7 L 340.0,296.3 L 355.0,294.7 L 370.0,293.7 L 385.0,293.7 L 400.0,286.4 L 415.0,281.7 L 430.0,302.0 L 445.0,302.0 L 460.0,283.8 L 475.0,291.6 L 490.0,297.8 L 505.0,302.0 L 520.0,298.9 L 535.0,302.0 L 550.0,284.9 L 565.0,272.9 L 580.0,236.0 L 595.0,298.4 L 610.0,297.8 L 625.0,291.1 L 640.0,294.2 L 655.0,291.1 L 670.0,302.0 L 685.0,282.8 L 700.0,276.5 L 715.0,269.8 L 730.0,237.0 L 745.0,265.6 L 760.0,266.1 L 775.0,296.3 L 790.0,302.0 L 805.0,296.3 L 820.0,300.4 L 835.0,285.9 L 850.0,299.9 L 850.0,302 Z" fill="url(#flowFill)"/>
+<polyline points="70.0,302.0 85.0,301.5 100.0,279.1 115.0,278.6 130.0,288.5 145.0,276.5 160.0,294.7 175.0,285.4 190.0,262.5 205.0,277.1 220.0,301.5 235.0,298.9 250.0,301.5 265.0,300.4 280.0,297.8 295.0,302.0 310.0,294.2 325.0,293.7 340.0,296.3 355.0,294.7 370.0,293.7 385.0,293.7 400.0,286.4 415.0,281.7 430.0,302.0 445.0,302.0 460.0,283.8 475.0,291.6 490.0,297.8 505.0,302.0 520.0,298.9 535.0,302.0 550.0,284.9 565.0,272.9 580.0,236.0 595.0,298.4 610.0,297.8 625.0,291.1 640.0,294.2 655.0,291.1 670.0,302.0 685.0,282.8 700.0,276.5 715.0,269.8 730.0,237.0 745.0,265.6 760.0,266.1 775.0,296.3 790.0,302.0 805.0,296.3 820.0,300.4 835.0,285.9 850.0,299.9" fill="none" stroke="#BEF264" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="850.0" cy="299.9" r="3.5" fill="#BEF264" stroke="#0B0E0C" stroke-width="1.5"/>
+<text x="32" y="336" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" fill="#8A938C">135 active days · best day 73 on 23 Aug 2026</text>
 <text x="764" y="336" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" fill="#55625A">less</text>
 <rect x="772" y="327" width="10" height="10" rx="2" fill="#121814"/>
 <rect x="785" y="327" width="10" height="10" rx="2" fill="#2C4A20"/>

@@ -50,7 +50,7 @@
 <text x="560" y="212" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" letter-spacing="1.6" fill="#8A938C">CONSISTENCY</text>
 <rect x="560" y="232" width="148" height="78" rx="12" fill="#101510" stroke="#1F2A22" stroke-width="1"/>
 <text x="574" y="257" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9" letter-spacing="1.1" fill="#8A938C">CURRENT STREAK</text>
-<text x="574" y="289" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="27" font-weight="700" fill="#F4F6F5">1</text>
+<text x="574" y="289" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="27" font-weight="700" fill="#F4F6F5">0</text>
 <text x="694" y="289" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9" fill="#55625A">days</text>
 <rect x="720" y="232" width="148" height="78" rx="12" fill="#101510" stroke="#1F2A22" stroke-width="1"/>
 <text x="734" y="257" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9" letter-spacing="1.1" fill="#8A938C">LONGEST STREAK</text>

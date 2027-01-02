@@ -25,7 +25,6 @@
 <text x="54" y="103" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9" fill="#55625A">Mon</text>
 <text x="54" y="133" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9" fill="#55625A">Wed</text>
 <text x="54" y="163" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9" fill="#55625A">Fri</text>
-<rect x="64" y="138" width="12" height="12" rx="2" fill="#121814"><title>2026-01-01: 0 contributions</title></rect>
 <rect x="64" y="153" width="12" height="12" rx="2" fill="#121814"><title>2026-01-02: 0 contributions</title></rect>
 <rect x="64" y="168" width="12" height="12" rx="2" fill="#121814"><title>2026-01-03: 0 contributions</title></rect>
 <rect x="79" y="78" width="12" height="12" rx="2" fill="#121814"><title>2026-01-04: 0 contributions</title></rect>
@@ -391,6 +390,7 @@
 <rect x="844" y="123" width="12" height="12" rx="2" fill="#121814"><title>2026-12-30: 0 contributions</title></rect>
 <rect x="844" y="138" width="12" height="12" rx="2" fill="#121814"><title>2026-12-31: 0 contributions</title></rect>
 <rect x="844" y="153" width="12" height="12" rx="2" fill="#121814"><title>2027-01-01: 0 contributions</title></rect>
+<rect x="844" y="168" width="12" height="12" rx="2" fill="#121814"><title>2027-01-02: 0 contributions</title></rect>
 <text x="64" y="214" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" letter-spacing="1.4" fill="#8A938C">WEEKLY PACE</text>
 <text x="868" y="214" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" fill="#55625A">peak 127 / week</text>
 <line x1="64" y1="302" x2="868" y2="302" stroke="#1B241E" stroke-width="1"/>
